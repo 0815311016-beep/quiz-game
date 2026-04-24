@@ -42,16 +42,16 @@ function showNextQuestion() {
     let questionElm = document.getElementById("question");
     questionElm.innerText = question.question;
     // TODO: Set the text of each option element
-    let option1Text = document.getElementById("option1Text");
+    let option1Text = document.getElementById("option1text");
     option1Text.innerText = question.option1;
 
-    let option2Text = document.getElementById("option2Text");
+    let option2Text = document.getElementById("option2text");
     option2Text.innerText = question.option2;
 
-    let option3Text = document.getElementById("option3Text");
+    let option3Text = document.getElementById("option3text");
     option3Text.innerText = question.option3;
 
-    let option4Text = document.getElementById("option4Text");
+    let option4Text = document.getElementById("option4text");
     option4Text.innerText = question.option4;
 
 
@@ -75,15 +75,32 @@ function submitAnswer(event) {
     // TODO: Use a conditional (if/else-if) to check which option was clicked and push the option text into the userAnswer array
     if (option1.clicked) {
         console.log("option1.picked");
+        userAnswer.push(question.option1);
     }
+    else if (option2.clicked) {
+        userAnswers.push(question.option2);
+    }
+    else if (option3.clicked) {
+        userAnswer.push(question.option3);
+    }
+    else if (option4.clicked) {
+        userAnswer.push(question.option4);
+    }
+    console.log(userAnswers);
     // TODO: Add one to the question index
-
+    index = index = 1;
     // TODO: Load the next question
+
 }
 
 function checkAnswers() {
     // TODO: Iterate through the user answers array and count how many are correct
-
+    let numCorrect = 0;
+    for(let i = 0; i < userAnswers.length; i++) {
+        let userAnswer = userAnswers[1];
+        let question = questions[1];
+        
+    }
     // TODO: Show an alert to the user with how many they got right out of the total
 
     // TODO: Reset and start over
